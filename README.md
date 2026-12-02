@@ -3,6 +3,9 @@
 > **Hackathon prototype:** A graph-powered platform concept that helps
 > students discover complementary teammates for projects and hackathons.
 
+Live link
+https://team-match-ai-lilac.vercel.app/
+
 ## 1. Overview
 
 Finding a good project team is about more than finding people with the
